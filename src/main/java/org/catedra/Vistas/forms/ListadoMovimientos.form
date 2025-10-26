@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="org.catedra.Vistas.forms.ListadoMovimientos">
+  <grid id="27dc6" binding="pnlEntradaContenedor" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="20" width="815" height="504"/>
+    </constraints>
+    <properties>
+      <foreground color="-13947600"/>
+      <minimumSize width="668" height="279"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <grid id="4688d" binding="pnlEntrada" layout-manager="GridLayoutManager" row-count="2" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="0" left="0" bottom="0" right="0"/>
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-589830"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <grid id="3e9f4" binding="pnlEncabezado" layout-manager="GridLayoutManager" row-count="2" column-count="4" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+            <margin top="0" left="0" bottom="0" right="0"/>
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false">
+                <minimum-size width="-1" height="20"/>
+              </grid>
+            </constraints>
+            <properties>
+              <autoscrolls value="true"/>
+              <background color="-15616807"/>
+            </properties>
+            <border type="none"/>
+            <children>
+              <component id="fb124" class="javax.swing.JButton" binding="btnMenu">
+                <constraints>
+                  <grid row="0" column="0" row-span="2" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <background color="-15616807"/>
+                  <borderPainted value="false"/>
+                  <contentAreaFilled value="false"/>
+                  <focusable value="false"/>
+                  <icon value="images/menu.png"/>
+                  <label value=""/>
+                  <text value=""/>
+                </properties>
+              </component>
+              <component id="4805f" class="javax.swing.JLabel" binding="lblUsuario">
+                <constraints>
+                  <grid row="0" column="3" row-span="2" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <font size="14" style="1"/>
+                  <icon value="images/usuario.png"/>
+                  <iconTextGap value="5"/>
+                  <inheritsPopupMenu value="true"/>
+                  <text value="Label"/>
+                </properties>
+              </component>
+              <component id="562f9" class="javax.swing.JLabel" binding="lblRol">
+                <constraints>
+                  <grid row="0" column="2" row-span="2" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <enabled value="true"/>
+                  <focusCycleRoot value="false"/>
+                  <font size="14" style="1"/>
+                  <icon value="images/rol.png"/>
+                  <iconTextGap value="5"/>
+                  <inheritsPopupMenu value="true"/>
+                  <text value="Label"/>
+                  <visible value="true"/>
+                </properties>
+              </component>
+              <hspacer id="601f">
+                <constraints>
+                  <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="1" hsize-policy="6" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+                </constraints>
+              </hspacer>
+            </children>
+          </grid>
+          <grid id="a60" layout-manager="GridLayoutManager" row-count="3" column-count="3" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+            <margin top="0" left="0" bottom="0" right="0"/>
+            <constraints>
+              <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties/>
+            <border type="none"/>
+            <children>
+              <grid id="fa56" binding="pnlmenu" layout-manager="GridLayoutManager" row-count="6" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                <margin top="0" left="5" bottom="0" right="5"/>
+                <constraints>
+                  <grid row="0" column="0" row-span="3" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false">
+                    <minimum-size width="50" height="-1"/>
+                  </grid>
+                </constraints>
+                <properties>
+                  <background color="-589830"/>
+                </properties>
+                <border type="none"/>
+                <children>
+                  <component id="86150" class="javax.swing.JButton" binding="btnREntradas">
+                    <constraints>
+                      <grid row="1" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-16742145"/>
+                      <font size="16"/>
+                      <text value="Registro de movimiento"/>
+                    </properties>
+                  </component>
+                  <component id="30149" class="javax.swing.JButton" binding="btnDInventario">
+                    <constraints>
+                      <grid row="2" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-16742145"/>
+                      <font size="16"/>
+                      <text value="Detalles inventario"/>
+                    </properties>
+                  </component>
+                  <component id="f1f07" class="javax.swing.JButton" binding="btnEstadisticas">
+                    <constraints>
+                      <grid row="3" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-16742145"/>
+                      <font size="16"/>
+                      <text value="Estadisiticas"/>
+                    </properties>
+                  </component>
+                  <component id="10d81" class="javax.swing.JButton" binding="btnRUsuario">
+                    <constraints>
+                      <grid row="4" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-16742145"/>
+                      <font size="16"/>
+                      <text value="Registrar usuario"/>
+                    </properties>
+                  </component>
+                  <component id="e821d" class="javax.swing.JButton" binding="btncerrarSesión">
+                    <constraints>
+                      <grid row="5" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-1751742"/>
+                      <font size="16"/>
+                      <text value="Cerrar sesión"/>
+                    </properties>
+                  </component>
+                  <component id="2d68e" class="javax.swing.JButton" binding="btnInicio">
+                    <constraints>
+                      <grid row="0" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <background color="-16742145"/>
+                      <font size="16" style="1"/>
+                      <text value="Inicio"/>
+                    </properties>
+                  </component>
+                </children>
+              </grid>
+              <grid id="8549a" binding="pnlDatos" layout-manager="GridLayoutManager" row-count="2" column-count="4" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                <margin top="10" left="10" bottom="10" right="10"/>
+                <constraints>
+                  <grid row="0" column="1" row-span="3" col-span="2" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties/>
+                <border type="none" title=""/>
+                <children>
+                  <scrollpane id="d88d5" binding="movimientoScroll">
+                    <constraints>
+                      <grid row="1" column="0" row-span="1" col-span="4" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties/>
+                    <border type="none"/>
+                    <children>
+                      <component id="e293c" class="javax.swing.JTable" binding="tblMovimientos">
+                        <constraints/>
+                        <properties>
+                          <autoCreateRowSorter value="false"/>
+                          <inheritsPopupMenu value="false"/>
+                          <opaque value="true"/>
+                          <visible value="true"/>
+                        </properties>
+                      </component>
+                    </children>
+                  </scrollpane>
+                  <grid id="8f860" layout-manager="GridLayoutManager" row-count="2" column-count="4" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                    <margin top="0" left="0" bottom="0" right="0"/>
+                    <constraints>
+                      <grid row="0" column="0" row-span="1" col-span="4" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties/>
+                    <border type="none" title="Filtros de busqueda"/>
+                    <children>
+                      <component id="9b57a" class="javax.swing.JTextField" binding="txtBusqueda">
+                        <constraints>
+                          <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                            <preferred-size width="150" height="-1"/>
+                          </grid>
+                        </constraints>
+                        <properties>
+                          <text value=""/>
+                        </properties>
+                      </component>
+                      <component id="7da94" class="javax.swing.JButton" binding="btnBuscar">
+                        <constraints>
+                          <grid row="0" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <background color="-16742145"/>
+                          <font size="14" style="1"/>
+                          <text value="Buscar"/>
+                        </properties>
+                      </component>
+                      <grid id="dab7e" layout-manager="GridLayoutManager" row-count="3" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+                        <margin top="0" left="0" bottom="0" right="0"/>
+                        <constraints>
+                          <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <doubleBuffered value="true"/>
+                          <enabled value="true"/>
+                          <focusable value="true"/>
+                          <opaque value="true"/>
+                          <requestFocusEnabled value="true"/>
+                        </properties>
+                        <border type="empty" title=" ">
+                          <font/>
+                          <title-color color="-2104859"/>
+                        </border>
+                        <children>
+                          <component id="7ba57" class="javax.swing.JLabel">
+                            <constraints>
+                              <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                            </constraints>
+                            <properties>
+                              <text value="Tipo de movimiento"/>
+                            </properties>
+                          </component>
+                          <component id="538" class="javax.swing.JLabel">
+                            <constraints>
+                              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                            </constraints>
+                            <properties>
+                              <text value="Tipo de categoria"/>
+                            </properties>
+                          </component>
+                          <component id="f9b9c" class="javax.swing.JComboBox" binding="cmbTipo">
+                            <constraints>
+                              <grid row="1" column="1" row-span="2" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                            </constraints>
+                            <properties>
+                              <model>
+                                <item value="ENTRADA"/>
+                                <item value="SALIDA"/>
+                              </model>
+                              <name value=""/>
+                              <selectedIndex value="-1"/>
+                              <toolTipText value=""/>
+                            </properties>
+                          </component>
+                          <component id="ffab1" class="javax.swing.JComboBox" binding="cmbCategoria">
+                            <constraints>
+                              <grid row="1" column="0" row-span="2" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+                            </constraints>
+                            <properties>
+                              <model>
+                                <item value="Compra a vendedor"/>
+                                <item value="Devolución de cliente"/>
+                                <item value="Transferencia recibida"/>
+                                <item value="Transferencia enviada"/>
+                                <item value="Venta"/>
+                                <item value="Devolución a proveedor"/>
+                                <item value="Merma o deterioro"/>
+                                <item value="Consumo interno"/>
+                              </model>
+                              <selectedIndex value="-1"/>
+                            </properties>
+                          </component>
+                        </children>
+                      </grid>
+                      <component id="5523a" class="javax.swing.JButton" binding="btnDetalles">
+                        <constraints>
+                          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <background color="-16742145"/>
+                          <font size="14" style="1"/>
+                          <text value="Ver detalles"/>
+                        </properties>
+                      </component>
+                      <component id="d2f79" class="javax.swing.JButton" binding="btnLimpiarFiltros">
+                        <constraints>
+                          <grid row="1" column="1" row-span="1" col-span="3" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+                        </constraints>
+                        <properties>
+                          <text value="Limpiar filtros de busqueda"/>
+                        </properties>
+                      </component>
+                    </children>
+                  </grid>
+                </children>
+              </grid>
+            </children>
+          </grid>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>
